@@ -1,3 +1,5 @@
+**LISTA DE ETIQUETAS DE JAVADOC**
+
 | ETIQUETA|DESCRIPCION|SINTAXIS|
 | -----| ------ |----|
 | @autor|Lo que hace esta etiquta es poner el nombre del autor |@autor nombre-texto|
